@@ -345,7 +345,7 @@ void addDriver(void) {
     	hasChar = 0;
         cout << "Введите ФИО: ";
         cin.getline(newDriver.fullName, STRING_SIZE);
-        if(cin.fail()) {
+        if (cin.fail()) {
         	cin.clear();
         	clearInput();
         	break;
